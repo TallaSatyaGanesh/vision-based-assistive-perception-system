@@ -10,7 +10,7 @@ The primary goal of this project is to build an assistive perception platform th
 
 Rather than simply outputting raw object bounding-box labels, the system perceives environmental context, spatial relationships (e.g., *"to your left"*, *"directly in front"*), and obstacles, communicating them through spoken voice output in selectable languages—initially **English** and **Telugu**.
 
----
+-----
 
 ## 3. Approved Technology Stack
 * **Mobile Client**: Flutter (Targeting Android initially)
@@ -19,7 +19,7 @@ Rather than simply outputting raw object bounding-box labels, the system perceiv
 * **Voice Output**: Dual-language support (**English** and **Telugu**)
 * **Client-Server Communication**: REST API (`POST /api/v1/perceive`)
 
----
+-----
 
 ## 4. Current Development Status
 * **Phase**: Provider-Independent Perception Architecture (Phase 2 Completed)
